@@ -13,9 +13,9 @@ export const site = {
   countryCode: "DE",
 } as const;
 
-export const homeTitle = "LokalLob – Google-Profile betreuen für Restaurants und Friseure";
+export const homeTitle = "LokalLob – Google-Bewertungen & Profile für lokale Betriebe";
 
 export const description =
-  "LokalLob betreut Google-Unternehmensprofile und Bewertungsantworten für Restaurants und Friseure. Kontakt per E-Mail, die Website folgt in Kürze.";
+  "LokalLob betreut Google-Bewertungen und Google-Unternehmensprofile für lokale Betriebe, etwa Restaurants, Friseure, Werkstätten und Studios.";
 
 export const logoUrl = `${site.url}/icon-192x192.png`;
