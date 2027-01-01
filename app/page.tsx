@@ -17,8 +17,7 @@ export default function Page() {
         </p>
         <h1>Bald verfügbar</h1>
         <p className="lede">
-          LokalLob betreut Google-Unternehmensprofile und Bewertungsantworten für Restaurants und
-          Friseure.
+          LokalLob kümmert sich um Ihre Google-Bewertungen und Ihr Google-Unternehmensprofil, damit Sie sich auf Ihre Kunden konzentrieren können. Für Restaurants, Friseure, Werkstätten, Studios und jeden anderen lokalen Betrieb.
         </p>
         <p className="contact-line">
           Kontakt: <a href={`mailto:${site.email}`}>{site.email}</a>

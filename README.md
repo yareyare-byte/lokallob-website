@@ -1,6 +1,6 @@
 # LokalLob — Vorschaltseite
 
-Vorschaltseite für [lokallob.de](https://lokallob.de). Die Seite zeigt Logo, Kurzbeschreibung, „Bald verfügbar“ und den Kontakt `mailto:kontakt@lokallob.de`, dazu Impressum und Datenschutz.
+Vorschaltseite für [lokallob.de](https://lokallob.de). LokalLob richtet sich an lokale Betriebe mit Google-Unternehmensprofil, etwa Restaurants, Friseure, Werkstätten und Studios. Die Seite zeigt Logo, Kurzbeschreibung, „Bald verfügbar“ und den Kontakt `mailto:kontakt@lokallob.de`, dazu Impressum und Datenschutz.
 
 ## Lokal starten
 
