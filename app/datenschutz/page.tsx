@@ -3,9 +3,14 @@ import Link from "next/link";
 import { site } from "../../lib/site";
 
 export const metadata: Metadata = {
-  title: "Datenschutzerklärung",
+  title: "Datenschutz",
   description: "Datenschutzerklärung der Vorschaltseite von LokalLob: Hosting, E-Mail-Kontakt und Ihre Rechte.",
-  alternates: { canonical: "/datenschutz" },
+  alternates: { canonical: `${site.url}/datenschutz/` },
+  openGraph: {
+    title: "Datenschutz | LokalLob",
+    url: `${site.url}/datenschutz/`,
+    siteName: site.name,
+  },
 };
 
 export default function DatenschutzPage() {
