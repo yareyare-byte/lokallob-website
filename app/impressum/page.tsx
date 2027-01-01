@@ -5,7 +5,12 @@ import { site } from "../../lib/site";
 export const metadata: Metadata = {
   title: "Impressum",
   description: `Impressum von LokalLob gemäß § 5 DDG. ${site.operator}, ${site.street}, ${site.postalCode} ${site.city}.`,
-  alternates: { canonical: "/impressum" },
+  alternates: { canonical: `${site.url}/impressum/` },
+  openGraph: {
+    title: "Impressum | LokalLob",
+    url: `${site.url}/impressum/`,
+    siteName: site.name,
+  },
 };
 
 export default function ImpressumPage() {
